@@ -9,7 +9,7 @@ Then just run "mindGame.exe", it's launcher.
 ### Lan network
 To connect to other players, you need connect yourself and the players with one local network.
 This can be done with software to create a **LAN network**.
-For example, I use *Hamachi*.
+For example, I use **Hamachi**.
 
 ### Launch
 In launcher's input box paste ipv4 of your **LAN net**
