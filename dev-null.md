@@ -1,3 +1,3 @@
 # There will be something
 ## Docs
-+ [mindGame](#mindGame)
++ [mindGame](mindGame)
