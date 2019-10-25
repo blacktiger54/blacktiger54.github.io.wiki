@@ -3,7 +3,7 @@ Multiplayer node.js application game for creating adventure stories in real time
 
 ## Setup
 Download zip and unpack it.
-Then just run "mindGame.exe", it's launcher.
+Then just run "mindGame.exe", it's server launcher.
 
 ## Using
 ### Lan network
