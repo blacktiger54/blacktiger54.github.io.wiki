@@ -13,6 +13,7 @@ For example, I use **Hamachi**.
 
 ### Launch
 In launcher's input box paste ipv4 of your **LAN net**
+Then just click on "start"
 
 ### Connecting 
 To connect to the server, simply enter in the address bar of the browser: `[IPv4]:3000`(url printed in launcher's "url" line)
